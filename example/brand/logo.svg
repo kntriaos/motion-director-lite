@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260">
+  <circle cx="140" cy="130" r="96" fill="none" stroke="#1B2B24" stroke-width="14"/>
+  <path d="M140 58 L186 126 H162 L196 176 H84 L118 126 H94 Z" fill="#D6482B"/>
+  <rect x="131" y="172" width="18" height="34" fill="#1B2B24"/>
+  <text x="276" y="122" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="700" fill="#1B2B24" letter-spacing="-4">Pedal</text>
+  <text x="276" y="212" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="700" fill="#D6482B" letter-spacing="-4">&amp; Pine</text>
+</svg>

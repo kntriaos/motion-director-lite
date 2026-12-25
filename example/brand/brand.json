@@ -1,0 +1,6 @@
+{
+  "_readme": "FICTIONAL brand, used only in the example. Copy this file to the brand/ folder and change everything.",
+  "name": "Pedal & Pine",
+  "colors": { "background": "#F2EDE1", "text": "#1B2B24", "accent": "#D6482B", "muted": "#66736A" },
+  "logo": "logo.svg"
+}

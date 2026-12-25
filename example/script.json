@@ -1,0 +1,10 @@
+{
+  "id": "pedal-and-pine",
+  "duration": 12,
+  "scenes": [
+    { "type": "hook", "kicker": "Bike repair shop", "lines": ["That noise", "is not", "normal."], "accent": 2, "sub": "Your bike has been asking for help." },
+    { "type": "list", "title": "What we hear all day", "label": "FIXED", "items": ["Chain that skips", "Brakes that squeal", "Gears that hunt"] },
+    { "type": "phrase", "lines": [{ "t": "Squeak", "color": "muted", "strike": true }, { "t": "then" }, { "t": "silence.", "color": "accent" }] },
+    { "type": "signoff", "tagline": "Bike repair shop", "cta": "Book a tune-up", "site": "pedalandpine.example" }
+  ]
+}
