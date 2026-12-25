@@ -1,0 +1,12 @@
+{
+  "name": "motion-director-lite",
+  "displayName": "Motion Director Lite",
+  "version": "1.1.0",
+  "description": "Motion graphics from a short JSON script: animated vertical videos (Reels, Shorts, simple video ads) rendered as MP4 on your own computer.",
+  "author": { "name": "kntrIA", "url": "https://github.com/kntriaos" },
+  "homepage": "https://github.com/kntriaos/motion-director-lite",
+  "repository": "https://github.com/kntriaos/motion-director-lite",
+  "license": "MIT",
+  "keywords": ["motion-graphics", "video", "reels", "shorts", "video-ads", "kinetic-typography", "hyperframes", "gsap"],
+  "skills": ["./.claude/skills/"]
+}

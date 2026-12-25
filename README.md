@@ -1,6 +1,6 @@
-# Motion Director Lite
+# Motion Director Lite: motion graphics with Claude Code, from a short script
 
-Write a short script, get an animated vertical video. A free, open source engine and Claude Code skill for motion graphics: Reels, Shorts and simple video ads, rendered as MP4 on your own computer.
+Write a short JSON script, or ask Claude Code to write it, and get an animated vertical video as MP4. A free, open source motion graphics skill and engine for Reels, Shorts, TikTok and simple video ads. It renders on your own computer with HyperFrames, GSAP and ffmpeg: no After Effects, no video model, no upload.
 
 [![The example video made by this repository](docs/example.gif)](docs/example.mp4)
 
@@ -39,7 +39,13 @@ Tested on Windows 10. **We have not tested it on a Mac or on Linux yet.** If you
 
 Or open [Claude Code](https://code.claude.com/docs/en/setup) in this folder and ask in plain words: `make a 12 s video announcing our Tuesday deal`. The skill in `.claude/skills/quick-motion` tells Claude how to write the script, check the frames and render. Claude Code needs its own plan or API key. The engine runs without it.
 
-To add only the skill to a project you already have, run `npx skills add kntriaos/motion-director-lite`. The first time you ask for a video, Claude offers to download the engine.
+To use the skill from any folder, install it as a plugin inside Claude Code:
+
+```
+/plugin install motion-director-lite --marketplace kntriaos/motion-director-lite
+```
+
+That command needs Claude Code 2.1.275 or newer. The other way is `npx skills add kntriaos/motion-director-lite`. Either way, the first time you ask for a video Claude offers to download the engine.
 
 ### Scene types
 
@@ -67,7 +73,15 @@ The engine rejects a script that uses the same type back to back, any type more 
 | Videos designed from zero by Claude | No | Yes, with a written method, 42 techniques and 12 visual languages |
 | License | MIT | Personal license, client work allowed, no resale of the kit |
 
-[See three example videos and the scripts behind them](https://motion-director.pages.dev/examples?ref=github).
+[Watch the example videos](https://motion-director.pages.dev/examples?ref=github).
+
+## Common questions
+
+**Is it a Remotion alternative?** For short typographic videos, it can be. You write scenes and words in JSON and no React code. For anything beyond the four scene types, use [HyperFrames](https://github.com/heygen-com/hyperframes) or Remotion directly.
+
+**Does it generate footage?** No. It animates text, shapes and your logo. There is no AI video model and no credit per video.
+
+**Can I use the videos commercially?** Yes. The code is MIT and the sounds are synthesized here. Check the license of any music you add.
 
 ## Licenses
 

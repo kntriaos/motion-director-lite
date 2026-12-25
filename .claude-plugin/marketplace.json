@@ -1,0 +1,13 @@
+{
+  "name": "kntria",
+  "description": "Motion graphics tools for Claude Code by kntrIA.",
+  "owner": { "name": "kntrIA" },
+  "plugins": [
+    {
+      "name": "motion-director-lite",
+      "source": "./",
+      "description": "Motion graphics from a short JSON script, rendered as MP4 on your own computer.",
+      "category": "media"
+    }
+  ]
+}
