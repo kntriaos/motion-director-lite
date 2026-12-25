@@ -2,7 +2,9 @@
 
 Write a short script, get an animated vertical video. A free, open source engine and Claude Code skill for motion graphics: Reels, Shorts and simple video ads, rendered as MP4 on your own computer.
 
-The example in [`example/script.json`](example/script.json) is a 10 line text file for Pedal & Pine, a fictional shop. `npm run example` turns it into a video.
+[![The example video made by this repository](docs/example.gif)](docs/example.mp4)
+
+The video above came from [`example/script.json`](example/script.json), a 10 line text file. Pedal & Pine is a fictional shop. [Watch it with sound](docs/example.mp4).
 
 We are kntrIA, the authors of this project. We also sell the full version, [Motion Director](https://motion-director.pages.dev/?ref=github), and the table below shows the difference. This repository works on its own, with no account, watermark or time limit.
 
@@ -64,6 +66,8 @@ The engine rejects a script that uses the same type back to back, any type more 
 | Sound effects | 4, plus an ambient bed | 10, plus an ambient bed |
 | Videos designed from zero by Claude | No | Yes, with a written method, 42 techniques and 12 visual languages |
 | License | MIT | Personal license, client work allowed, no resale of the kit |
+
+[See three example videos and the scripts behind them](https://motion-director.pages.dev/examples?ref=github).
 
 ## Licenses
 
