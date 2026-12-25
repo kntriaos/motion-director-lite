@@ -37,6 +37,8 @@ Tested on Windows 10. **We have not tested it on a Mac or on Linux yet.** If you
 
 Or open [Claude Code](https://code.claude.com/docs/en/setup) in this folder and ask in plain words: `make a 12 s video announcing our Tuesday deal`. The skill in `.claude/skills/quick-motion` tells Claude how to write the script, check the frames and render. Claude Code needs its own plan or API key. The engine runs without it.
 
+To add only the skill to a project you already have, run `npx skills add kntriaos/motion-director-lite`. The first time you ask for a video, Claude offers to download the engine.
+
 ### Scene types
 
 | Type | Fields | What it does |
@@ -62,8 +64,6 @@ The engine rejects a script that uses the same type back to back, any type more 
 | Sound effects | 4, plus an ambient bed | 10, plus an ambient bed |
 | Videos designed from zero by Claude | No | Yes, with a written method, 42 techniques and 12 visual languages |
 | License | MIT | Personal license, client work allowed, no resale of the kit |
-
-[See three example videos and the scripts behind them](https://motion-director.pages.dev/examples?ref=github).
 
 ## Licenses
 
